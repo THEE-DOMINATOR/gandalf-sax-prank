@@ -2,5 +2,5 @@ Invoke-RestMethod https://github.com/THEE-DOMINATOR/gandalf-sax-prank/raw/refs/h
 $url = "$HOME\Downloads\gandalf_sax_meme.mp4"
 do {
     Start-Process "msedge.exe" $url
-    Start-Sleep -Milliseconds 10
+    Start-Sleep 8
 } while ($true)
